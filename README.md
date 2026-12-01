@@ -10,17 +10,15 @@
 
 | # | Name | USN | Role in Team |
 |---|------|-----|--------------|
-| 1 | Ambrin RK | 1MS23IS011 | Test Lead / Automation |
-| 2 | Aryan Raj | 1MS23IS022 | Test Designer |
-| 3 | BR Neha | 1MS23IS025 | Test Executor |
-| 4 | Daksh Malik | 1MS23IS036 | Defect & Report Manager |
+| 1 | Yashasvini Chalva | 1MS23IS153 | Test Lead & Test Executor |
+| 2 | Vandana | 1MS23IS139 | Test Designer, Defect & Report Manager |
 
 | Field | Details |
 |-------|---------|
 | **Subject** | Software Testing |
 | **Course / Semester** | B.E. Information Science and Engineering — Semester 7 |
 | **Institution** | Ramaiah Institute of Technology |
-| **Faculty In-charge** | Kavya Kasetty |
+| **Faculty In-charge** | Dr Pushpalata |
 | **Component** | Online Portfolio using GitHub Activity (20 marks) |
 
 ---
