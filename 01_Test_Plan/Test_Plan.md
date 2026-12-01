@@ -4,7 +4,7 @@
 |-------|-------|
 | Test Plan ID | TP-OES-01 |
 | Version | 1.0 |
-| Prepared by | Ambrin RK (1MS23IS011), Aryan Raj (1MS23IS022), BR Neha (1MS23IS025), Daksh Malik (1MS23IS036) |
+| Prepared by | Yashasvini Chalva (1MS23IS153), Vandana (1MS23IS139) |
 | Standard followed | IEEE 829 (adapted) |
 
 ---
@@ -104,10 +104,8 @@ scope, approach, resources, schedule and criteria for testing the core functiona
 
 | Role | Member | Responsibility |
 |------|--------|----------------|
-| Test Lead / Automation | Ambrin RK | Test plan, review, JUnit automation, GitHub repository maintenance |
-| Test Designer | Aryan Raj | Test case design using EP, BVA, decision table, state transition |
-| Test Executor | BR Neha | Test execution, recording actual results |
-| Defect & Report Manager | Daksh Malik | Defect logging, tracking, retesting, summary report |
+| Test Lead / Automation | Yashasvini | Test plan, review, JUnit automation, GitHub repository maintenance |
+| Test Designer | Vandana | Test case design using EP, BVA, decision table, state transition |
 
 ## 11. Schedule
 
@@ -136,10 +134,3 @@ scope, approach, resources, schedule and criteria for testing the core functiona
 | High | Major function works incorrectly; workaround difficult. |
 | Medium | Function works incorrectly in specific conditions; workaround exists. |
 | Low | Cosmetic or minor issue. |
-
-## 14. Approvals
-
-| Name | Role | Signature / Date |
-|------|------|------------------|
-| Ambrin RK | Test Lead | |
-| Kavya Kasetty | Faculty In-charge | |
